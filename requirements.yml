@@ -1,0 +1,18 @@
+name: env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+- beautifulsoup4=4.8.2
+- blast=2.10.1
+- hmmer=3.3.2
+- minimap2=2.17
+- numpy=1.22.4
+- perl-storable>=3.15
+- perl
+- python=3.8
+- samtools=1.9
+- snakemake=7.17.1
+- ucsc-bedgraphtobigwig=377
+- ucsc-fatotwobit=377
+- ucsc-twobitinfo=377
